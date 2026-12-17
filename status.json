@@ -1,10 +1,11 @@
 {
-  "current_status": "up",
-  "consecutive_failures": 0,
+  "current_status": "suspect",
+  "consecutive_failures": 1,
   "last_success_utc": "2026-12-17T16:28:13+00:00",
-  "checked_at_utc": "2026-12-17T16:28:13+00:00",
+  "checked_at_utc": "2026-12-17T20:41:03+00:00",
   "url": "https://pavelgradov.ru/",
-  "http_code": 200,
-  "response_ms": 2829,
-  "last_failure_utc": "2026-12-17T10:07:06+00:00"
+  "http_code": null,
+  "response_ms": 12184,
+  "last_failure_utc": "2026-12-17T20:41:03+00:00",
+  "incident_started_utc": "2026-12-17T20:41:03+00:00"
 }

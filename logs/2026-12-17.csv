@@ -2,3 +2,4 @@ checked_at_utc,url,status,http_code,response_ms,attempts,error
 2026-12-17T03:21:09+00:00,https://pavelgradov.ru/,up,200,2645,1,
 2026-12-17T10:07:06+00:00,https://pavelgradov.ru/,down,,281,2,URLError: <urlopen error [Errno 104] Connection reset by peer>
 2026-12-17T16:28:13+00:00,https://pavelgradov.ru/,up,200,2829,1,
+2026-12-17T20:41:03+00:00,https://pavelgradov.ru/,down,,12184,2,URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>
