@@ -1,10 +1,10 @@
 {
   "current_status": "up",
   "consecutive_failures": 0,
-  "last_success_utc": "2027-01-02T06:59:29+00:00",
-  "checked_at_utc": "2027-01-02T06:59:29+00:00",
+  "last_success_utc": "2027-01-02T14:15:46+00:00",
+  "checked_at_utc": "2027-01-02T14:15:46+00:00",
   "url": "https://pavelgradov.ru/",
   "http_code": 200,
-  "response_ms": 3866,
+  "response_ms": 3130,
   "last_failure_utc": "2026-12-20T02:03:27+00:00"
 }
